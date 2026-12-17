@@ -113,6 +113,9 @@
         <button data-cat="Fitness & Wellness" class="cat-filter-btn px-2.5 py-1 rounded-full bg-stone-100 dark:bg-stone-800 text-stone-600 dark:text-stone-300 hover:bg-amber-100 dark:hover:bg-amber-900/40 font-medium transition-all whitespace-nowrap">
           Fitness
         </button>
+        <button data-cat="Bevande" class="cat-filter-btn px-2.5 py-1 rounded-full bg-stone-100 dark:bg-stone-800 text-stone-600 dark:text-stone-300 hover:bg-amber-100 dark:hover:bg-amber-900/40 font-medium transition-all whitespace-nowrap">
+          Bevande
+        </button>
       </div>
     </div>
 
@@ -1592,6 +1595,130 @@
           "<strong>Sac à poche:</strong> riempila solo a metà. Il calore delle mani scalda la panna, quindi rimettila in frigo tra un utilizzo e l'altro.",
           "<strong>Valori nutrizionali:</strong> ricalcolati. Nelle schede precedenti alla classica mancavano gli zuccheri della panna stessa e nella panna per maritozzi i grassi erano sovrastimati."
         ]
+      },
+      {
+        id: "ponce-arancia-zenzero",
+        title: "Ponce Caldo d'Arancia, Zenzero e Miele",
+        subtitle: "Bevanda calda per l'inverno con le Tarocco, senza alcol",
+        category: "Bevande",
+        icon: "fa-mug-hot",
+        yield: "Tazze grandi: [[#1]], da circa [[@317]] g",
+        scaling: { pieces: 1, pieceWeight: 317, label: "tazze", ask: "Quante" },
+        equipment: "Pentolino con coperchio, colino, spremiagrumi, pelapatate (oppure Bimby TM5)",
+        tags: ["Senza Alcol", "Bevanda Calda", "Arance Tarocco", "10 Minuti"],
+        ingredients: [
+          {
+            section: "Infuso",
+            items: [
+              "<strong>Acqua:</strong> [[100]] g",
+              "<strong>Scorza di arancia non trattata:</strong> di [[0,5]] arancia <em>(solo la parte arancione)</em>",
+              "<strong>Zenzero in polvere:</strong> [[1]] g <em>(½ cucchiaino raso per tazza)</em>",
+              "<strong>Cannella in polvere:</strong> [[0,5]] g <em>(¼ di cucchiaino per tazza)</em>",
+              "<strong>Chiodi di garofano:</strong> [[2]]"
+            ]
+          },
+          {
+            section: "Spremuta e Miele",
+            items: [
+              "<strong>Spremuta di arancia, con la polpa:</strong> [[200]] g <em>(2-3 arance Tarocco per tazza)</em>",
+              "<strong>Miele:</strong> [[15]] g <em>(ideale quello di zagara)</em>"
+            ]
+          },
+          {
+            section: "Facoltativi",
+            items: [
+              "<strong>Fettine di limone:</strong> [[1]]",
+              "<strong>Rum scuro:</strong> [[10]]-[[15]] g"
+            ]
+          }
+        ],
+        steps: [
+          {
+            title: "Scorza",
+            items: [
+              "Lava bene l'arancia e preleva la scorza con il pelapatate, lasciando la parte bianca, che è amara."
+            ]
+          },
+          {
+            title: "Spezie a freddo",
+            items: [
+              "Versa i [[100]] g di acqua fredda in un pentolino, aggiungi lo zenzero e la cannella in polvere e frusta con una forchetta finché non restano grumi.",
+              "Unisci la scorza e i chiodi di garofano."
+            ]
+          },
+          {
+            title: "Infusione (3 minuti)",
+            items: [
+              "Porta a leggero bollore e lascia sobbollire <strong>3 minuti</strong> con il coperchio."
+            ]
+          },
+          {
+            title: "Spremuta",
+            items: [
+              "Nel frattempo spremi le arance: ti servono [[200]] g di spremuta con la polpa."
+            ]
+          },
+          {
+            title: "Filtraggio",
+            items: [
+              "Spegni il fuoco e filtra con un colino per togliere scorza e chiodi di garofano.",
+              "Le polveri restano in sospensione, ed è normale che il ponce sia un po' torbido.",
+              "Rimetti l'infuso nel pentolino."
+            ]
+          },
+          {
+            title: "Riscaldamento (3 minuti)",
+            items: [
+              "Aggiungi la spremuta e scalda a fiamma minima per <strong>2-3 minuti</strong>, finché fuma ma senza bollicine (<strong>60-65 °C</strong>).",
+              "In alternativa con il Bimby: infuso filtrato più spremuta, <strong>4 min / 65 °C / vel 1</strong>."
+            ]
+          },
+          {
+            title: "Miele",
+            items: [
+              "Togli dal fuoco, aggiungi i [[15]] g di miele e mescola finché non si scioglie.",
+              "Se usi il rum, aggiungilo ora."
+            ]
+          },
+          {
+            title: "Servizio",
+            items: [
+              "Versa in tazza, aggiungi la fettina di limone e bevi a piccoli sorsi, mescolando ogni tanto."
+            ]
+          }
+        ],
+        chefTips: [
+          "<strong>Mai far bollire la spremuta:</strong> il calore prolungato degrada la vitamina C e dà al succo un sapore cotto e amarognolo.",
+          "<strong>Spezie nell'acqua fredda:</strong> nell'acqua già calda fanno grumi che galleggiano.",
+          "<strong>Infusione breve:</strong> in polvere le spezie si estraggono subito, e oltre i 3 minuti diventano amare e terrose.",
+          "<strong>Coperchio durante l'infusione:</strong> trattiene gli oli essenziali della scorza.",
+          "<strong>Miele sempre fuori dal fuoco:</strong> sopra i 70 °C perde profumo.",
+          "<strong>Rum:</strong> solo se non stai prendendo farmaci (in particolare il paracetamolo) e non hai febbre alta. Altrimenti è meglio senza.",
+          "<strong>Fondo della tazza:</strong> le polveri si depositano, quindi mescola mentre bevi e lascia l'ultimo sorso.",
+          "<strong>Variante con spezie fresche:</strong> al posto delle polveri usa 5 g di zenzero fresco a fettine e 1 stecca di cannella, e fai sobbollire 5 minuti invece di 3. Il risultato è più limpido e profumato.",
+          "<strong>Zero sprechi – scorze essiccate:</strong> pela le arance spremute senza la parte bianca e lascia seccare le scorze 1-2 giorni sul termosifone o nel secondo forno con la sola luce accesa. Sono ottime per tisane e per profumare lo zucchero.",
+          "<strong>Zero sprechi – scorzette candite:</strong> con le scorze intere di 3-4 arance. Si sbollentano 3 volte in acqua nuova, poi si cuociono nello sciroppo di zucchero.",
+          "<strong>Zero sprechi – doppia dose di infuso:</strong> si conserva in frigo 2 giorni. Per la tazza successiva basta scaldarlo con la spremuta fresca."
+        ],
+        technicalNotes: [
+          "<strong>Resa:</strong> 1 tazza grande da circa 317 g (con la dose base).",
+          "<strong>Tempo:</strong> 10 minuti.",
+          "<strong>Valori nutrizionali:</strong> riferiti alla versione senza alcol. Con 15 g di rum sono circa 57 kcal per 100 g."
+        ],
+        nutritionTable: {
+          title: "Scheda Nutrizionale (Per 100 g, versione senza alcol)",
+          rows: [
+            { label: "Energia (Kcal)", value: "47 kcal" },
+            { label: "Proteine", value: "0,5 g" },
+            { label: "Carboidrati", value: "11 g" },
+            { label: "— di cui Zuccheri", value: "10 g" },
+            { label: "Grassi Totali", value: "0,1 g" },
+            { label: "— di cui Saturi", value: "0,0 g" },
+            { label: "— di cui Insaturi", value: "0,1 g" },
+            { label: "Fibre", value: "0,2 g" },
+            { label: "Sale", value: "0,0 g" }
+          ]
+        }
       }
     ];
 
@@ -1630,7 +1757,7 @@
         <div class="mb-6 bg-amber-50/70 dark:bg-amber-950/20 border border-amber-200/80 dark:border-amber-800/50 rounded-xl p-4">
           <div class="flex flex-wrap items-end gap-4">
             <label class="flex flex-col text-xs font-semibold text-stone-600 dark:text-stone-400 uppercase tracking-wider">
-              Quanti ${scaling.label}
+              ${scaling.ask || 'Quanti'} ${scaling.label}
               <input type="number" id="scalePieces" inputmode="numeric" min="1" step="1" value="${scaling.pieces}" class="mt-1 w-24 px-3 py-2 bg-white dark:bg-stone-900 border border-amber-300 dark:border-amber-700 rounded-xl font-bold text-amber-700 dark:text-amber-400 text-center text-lg focus:outline-none focus:ring-2 focus:ring-amber-500">
             </label>
             <label class="flex flex-col text-xs font-semibold text-stone-600 dark:text-stone-400 uppercase tracking-wider">
@@ -2090,7 +2217,7 @@
       }
 
       // Raggruppa le ricette filtrate per Categoria
-      const categoriesOrder = ["Lievitati Salati", "Panificazione", "Lievitati Dolci", "Dolci & Biscotti", "Fitness & Wellness"];
+      const categoriesOrder = ["Lievitati Salati", "Panificazione", "Lievitati Dolci", "Dolci & Biscotti", "Fitness & Wellness", "Bevande"];
       const grouped = {};
 
       filteredRecipes.forEach(recipe => {
